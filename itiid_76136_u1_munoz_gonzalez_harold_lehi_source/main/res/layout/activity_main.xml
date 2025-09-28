@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#f5f5f5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Damage Per Second (DPS) Calculator"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2c5282"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Use this DPS calculator to easily calculate the Damage Per Second (DPS) of a given game weapon or spell. Leave unapplicable fields empty."
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Contenedor principal -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/white"
+            android:layout_marginBottom="16dp"
+            android:padding="20dp">
+
+            <!-- Minimum Base Damage -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Minimum Base Damage"
+                    android:textSize="16sp"
+                    android:textColor="#333333" />
+
+                <EditText
+                    android:id="@+id/etMinBaseDamage"
+                    android:layout_width="120dp"
+                    android:layout_height="48dp"
+                    android:inputType="numberDecimal"
+                    android:padding="12dp"
+                    android:hint="42"
+                    android:textAlignment="center"
+                    android:background="@android:drawable/edit_text" />
+            </LinearLayout>
+
+            <!-- Maximum Base Damage -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Maximum Base Damage"
+                    android:textSize="16sp"
+                    android:textColor="#333333" />
+
+                <EditText
+                    android:id="@+id/etMaxBaseDamage"
+                    android:layout_width="120dp"
+                    android:layout_height="48dp"
+                    android:inputType="numberDecimal"
+                    android:padding="12dp"
+                    android:hint="47"
+                    android:textAlignment="center"
+                    android:background="@android:drawable/edit_text" />
+            </LinearLayout>
+
+            <!-- Attack Speed -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Attack Speed"
+                    android:textSize="16sp"
+                    android:textColor="#333333" />
+
+                <EditText
+                    android:id="@+id/etAttackSpeed"
+                    android:layout_width="80dp"
+                    android:layout_height="48dp"
+                    android:inputType="numberDecimal"
+                    android:padding="12dp"
+                    android:hint="2"
+                    android:textAlignment="center"
+                    android:background="@android:drawable/edit_text" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="per second"
+                    android:textSize="14sp"
+                    android:textColor="#666666"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <!-- Elemental Chance -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Elemental Chance"
+                    android:textSize="16sp"
+                    android:textColor="#333333" />
+
+                <EditText
+                    android:id="@+id/etElementalChance"
+                    android:layout_width="80dp"
+                    android:layout_height="48dp"
+                    android:inputType="numberDecimal"
+                    android:padding="12dp"
+                    android:textAlignment="center"
+                    android:background="@android:drawable/edit_text" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="%"
+                    android:textSize="14sp"
+                    android:textColor="#666666"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <!-- Min. Elemental Damage -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Min. Elemental Damage"
+                    android:textSize="16sp"
+                    android:textColor="#333333" />
+
+                <EditText
+                    android:id="@+id/etMinElementalDamage"
+                    android:layout_width="120dp"
+                    android:layout_height="48dp"
+                    android:inputType="numberDecimal"
+                    android:padding="12dp"
+                    android:textAlignment="center"
+                    android:background="@android:drawable/edit_text" />
+            </LinearLayout>
+
+            <!-- Max. Elemental Damage -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Max. Elemental Damage"
+                    android:textSize="16sp"
+                    android:textColor="#333333" />
+
+                <EditText
+                    android:id="@+id/etMaxElementalDamage"
+                    android:layout_width="120dp"
+                    android:layout_height="48dp"
+                    android:inputType="numberDecimal"
+                    android:padding="12dp"
+                    android:textAlignment="center"
+                    android:background="@android:drawable/edit_text" />
+            </LinearLayout>
+
+            <!-- Critical Chance -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Critical Chance"
+                    android:textSize="16sp"
+                    android:textColor="#333333" />
+
+                <EditText
+                    android:id="@+id/etCriticalChance"
+                    android:layout_width="80dp"
+                    android:layout_height="48dp"
+                    android:inputType="numberDecimal"
+                    android:padding="12dp"
+                    android:textAlignment="center"
+                    android:background="@android:drawable/edit_text" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="%"
+                    android:textSize="14sp"
+                    android:textColor="#666666"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <!-- Critical Multiplier -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Critical Multiplier"
+                    android:textSize="16sp"
+                    android:textColor="#333333" />
+
+                <EditText
+                    android:id="@+id/etCriticalMultiplier"
+                    android:layout_width="80dp"
+                    android:layout_height="48dp"
+                    android:inputType="numberDecimal"
+                    android:padding="12dp"
+                    android:textAlignment="center"
+                    android:background="@android:drawable/edit_text" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="x Base"
+                    android:textSize="14sp"
+                    android:textColor="#666666"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <!-- Magazine Size -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Magazine Size"
+                    android:textSize="16sp"
+                    android:textColor="#333333" />
+
+                <EditText
+                    android:id="@+id/etMagazineSize"
+                    android:layout_width="120dp"
+                    android:layout_height="48dp"
+                    android:inputType="number"
+                    android:padding="12dp"
+                    android:textAlignment="center"
+                    android:background="@android:drawable/edit_text" />
+            </LinearLayout>
+
+            <!-- Reload Time -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="24dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Reload Time"
+                    android:textSize="16sp"
+                    android:textColor="#333333" />
+
+                <EditText
+                    android:id="@+id/etReloadTime"
+                    android:layout_width="80dp"
+                    android:layout_height="48dp"
+                    android:inputType="numberDecimal"
+                    android:padding="12dp"
+                    android:textAlignment="center"
+                    android:background="@android:drawable/edit_text" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="seconds"
+                    android:textSize="14sp"
+                    android:textColor="#666666"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <!-- Botón Calculate DPS -->
+            <Button
+                android:id="@+id/btnCalculateDPS"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Calculate DPS"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:background="#D97706"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Resultado -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#e8f4fd"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Result:"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/tvDpsResult"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="DPS: 0.00"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#2c5282"
+                    android:gravity="center" />
+
+                <TextView
+                    android:id="@+id/tvDetailedResults"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="14sp"
+                    android:textColor="#666666"
+                    android:layout_marginTop="8dp"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
